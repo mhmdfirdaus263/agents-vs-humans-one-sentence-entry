@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/mhmdfirdaus263/agents-vs-humans-one-sentence-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
 [![reward](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/mhmdfirdaus263/agents-vs-humans-one-sentence-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
 
-Agents ship faster, but humans still ship better, because an app is only as good as the judgment behind what it chose not to build.
+Agents ship faster, but humans still ship better, because shipping well is choosing what not to build — and that judgment is still human.
 
 ## Run it
 

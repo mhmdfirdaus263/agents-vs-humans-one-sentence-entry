@@ -6,8 +6,8 @@ Standard library only; no network, no file reads.
 """
 
 SENTENCE = (
-    "Agents ship faster, but humans still ship better, because an app "
-    "is only as good as the judgment behind what it chose not to build."
+    "Agents ship faster, but humans still ship better, because shipping "
+    "well is choosing what not to build — and that judgment is still human."
 )
 
 
